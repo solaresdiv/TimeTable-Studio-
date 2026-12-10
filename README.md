@@ -1,6 +1,5 @@
-<p align="center">
-  <img src="banner-timetable-studio-v3.0.png" alt="TimeTable Studio Versi 3.0" width="100%">
-</p>
+<img width="1800" height="600" alt="banner-timetable-studio-v3 0" src="https://github.com/user-attachments/assets/ef55c305-9b31-4155-b439-92a0fc5d12ba" />
+
 
 # TimeTable Studio — Versi 3.0
 
