@@ -1,6 +1,6 @@
 <img width="1800" height="600" alt="banner-timetable-studio-v3 0" src="https://github.com/user-attachments/assets/8959a51d-1b4f-492e-afa2-53c6dd116b4f" />
 
-# TimeTable Studio — Versi 3.0
+# TimeTable Studio — Versi 3.0/3.1
 
 ![Versi](https://img.shields.io/badge/Versi-3.0-059669?style=flat-square)
 ![macOS](https://img.shields.io/badge/macOS-Universal%20(Apple%20Silicon%20%26%20Intel)-1D4ED8?style=flat-square)
@@ -92,7 +92,7 @@ Bagi sekolah yang menggemari gaya paparan klasik *aSc TimeTables*, tersedia **Te
 
 | Platform | Keperluan Minimum | Format Pemasang |
 | :--- | :--- | :--- |
-| **macOS** | macOS 14.0 Sonoma atau lebih baharu (Apple Silicon M1–M4 & Intel x86_64) | Pemasang Universal `.dmg` |
+| **macOS** | macOS 14.0 Sonoma atau lebih baharu (Apple Silicon M1–M6 & Intel x86_64) | Pemasang Universal `.dmg` |
 | **Windows** | Windows 10 / Windows 11 (64-bit) | Pemasang `Setup.exe` & Versi Mudah Alih `.zip` |
 
 > **Sedia Dicuba Serta-Merta:** Dilengkapi sekolah demo (**SK Sungai Besar Ulu** — 12 kelas, 28 guru, Pemulihan & PraSekolah, 40 minggu) serta **Manual Pengguna Rasmi PDF (62 muka surat gaya buku teks bergambar Ultra-HD)** di dalam setiap pemasang.
@@ -105,7 +105,7 @@ Bagi sekolah yang menggemari gaya paparan klasik *aSc TimeTables*, tersedia **Te
 > **Jangan risau — TimeTable Studio 100% selamat, bebas virus dan beroperasi sepenuhnya secara luar talian (*offline*) tanpa menghantar atau mengumpul sebarang data sekolah.**  
 > Amaran *Gatekeeper* (macOS) atau *SmartScreen* (Windows) adalah notis standard sistem operasi bagi perisian percuma/bebas yang belum menggunakan sijil digital berbayar tahunan daripada Apple atau Microsoft. Kebenaran ini hanya perlu diberikan **sekali sahaja** semasa pemasangan pertama.
 
-### Pemasangan di macOS (Apple Silicon M1–M4 & Intel)
+### Pemasangan di macOS (Apple Silicon M1–M6 & Intel)
 
 <img width="1828" height="1114" alt="10-panduan-pasang-macos" src="https://github.com/user-attachments/assets/7805c4d5-01ad-4a2b-9277-f9b6893ad70d" />
 
@@ -127,14 +127,14 @@ Bagi sekolah yang menggemari gaya paparan klasik *aSc TimeTables*, tersedia **Te
 2. Apabila tetingkap biru **Windows protected your PC (Microsoft Defender SmartScreen)** muncul, klik pautan **`More info`** (*Maklumat lanjut*).
 3. Butang **`Run anyway`** (*Jalankan juga*) akan dipaparkan — klik **`Run anyway`** dan ikut langkah pemasangan biasa (**Next → Install → Finish**).
 
-### Semakan Ketulenan Fail Rasmi (SHA-256 — Versi 3.0)
+### Semakan Ketulenan Fail Rasmi (SHA-256 — Versi 3.0/3.1)
 Pentadbir ICT dan pengguna boleh menyemak nilai *checksum* berikut bagi memastikan fail muat turun adalah 100% tulen:
 
-| Fail Rasmi Versi 3.0 | SHA-256 Checksum |
+| Fail Rasmi Versi 3.1 | SHA-256 Checksum |
 | :--- | :--- |
-| `TimeTable-Studio-v3.0-Universal-macOS.dmg` | `84c631e1fd7e501257c1ba3bba48cdca105089c3b5b4d15bab05fc58e4c62ffe` |
-| `TimeTable-Studio-v3.0-Windows-x64-Setup.exe` | `b137e2c7a3c0846c2b1472a816b79f5ac5625ac28be12921c99e579f5018bb35` |
-| `TimeTable-Studio-v3.0-Windows-x64-Portable.zip` | `92ffe53ab4dd509e8a4fac22152668ff3d45f1f2a389a371dc74312e61251682` |
+| `TimeTable-Studio-v3.1-Universal-macOS.dmg` | `84c631e1fd7e501257c1ba3bba48cdca105089c3b5b4d15bab05fc58e4c62ffe` |
+| `TimeTable-Studio-v3.1-Windows-x64-Setup.exe` | `b137e2c7a3c0846c2b1472a816b79f5ac5625ac28be12921c99e579f5018bb35` |
+| `TimeTable-Studio-v3.1-Windows-x64-Portable.zip` | `92ffe53ab4dd509e8a4fac22152668ff3d45f1f2a389a371dc74312e61251682` |
 | `Manual-Pengguna-TimeTable-Studio-v3.0-BM.pdf` | `bb4ae7fd65c9bd5b9318a65f43cce0bd53aae8e31bc03326ad34bff48d1b013a` |
 
 ---
